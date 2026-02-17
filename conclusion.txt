@@ -1,0 +1,21 @@
+Ümit Akbulut 
+B2280.060068
+
+MACHINE LEARNING FOR Aİ
+
+The aim of this project was to analyze sensor and device data obtained from smart home systems using the artificial intelligence system I developed and machine learning techniques. In this way, the AI was able to extract meaningful information from raw data and become more comprehensive and user-oriented.
+
+In the project, I applied both supervised and unsupervised learning methods. I used a linear regression model for continuous value prediction and improved the system's numerical prediction capability. Additionally, I tried multiple classification techniques for classification problems and compared the performance of these models. This process showed me that using multiple algorithms instead of relying on a single one facilitates more effective problem solving.
+
+To enable the AI to better understand and analyze the structure of sensor data, I applied the K-Means clustering method to group data points with similar features. To reduce data dimensionality and make the data more interpretable, I also applied the PCA method and visualized the most important components to make the data easier to understand.
+
+Additionally, I used the Apriori algorithm to enable the AI to analyze the relationships between devices that were active simultaneously in the smart home system. This allowed me to examine users' device usage habits and energy management behaviors and improve the AI's ability to provide solutions based on this information.
+
+As a result, the machine learning techniques I used in this project enabled the AI system I developed to become more comprehensive and user-friendly. Furthermore, I turned it into a system that can assist users in terms of energy efficiency and energy management.
+
+References;
+
+https://scikit-learn.org/stable/
+https://pandas.pydata.org/
+https://matplotlib.org/
+
